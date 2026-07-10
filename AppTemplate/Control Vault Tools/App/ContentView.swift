@@ -7,3 +7,7 @@ struct ContentView: View {
             .modelContainer(AppDataContainer.shared.container)
     }
 }
+
+#Preview {
+    ContentView()
+}

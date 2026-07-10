@@ -301,7 +301,7 @@
 				DEVELOPMENT_TEAM = TZCUKDMG3L;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Control Vault Tools";
+				INFOPLIST_KEY_CFBundleDisplayName = "Workshop Control";
 				INFOPLIST_KEY_NSCameraUsageDescription = "Allow access to the camera to take tools photos.";
 				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Allow access to the photo library to add projects and tools photos.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -338,7 +338,7 @@
 				DEVELOPMENT_TEAM = TZCUKDMG3L;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Control Vault Tools";
+				INFOPLIST_KEY_CFBundleDisplayName = "Workshop Control";
 				INFOPLIST_KEY_NSCameraUsageDescription = "Allow access to the camera to take tools photos.";
 				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Allow access to the photo library to add projects and tools photos.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
