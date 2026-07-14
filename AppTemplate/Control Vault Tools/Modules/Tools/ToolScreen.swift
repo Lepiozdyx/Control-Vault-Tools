@@ -16,7 +16,7 @@ struct ToolScreen: View {
                 HStack {
                     VStack(alignment: .leading) {
                         Text("Tools")
-                            .font(.system(size: 26.fitH, weight: .medium))
+                            .font(.system(size: 34, weight: .regular, design: .monospaced))
                             .foregroundColor(.white)
                         Text("Total: \(tools.count) tools")
                             .font(.system(size: 16.fitH, weight: .medium))
@@ -57,7 +57,7 @@ struct ToolScreen: View {
                 Spacer()
             }
             .padding(.horizontal, 16.fitW)
-            .padding(.top, 60.fitH)
+            .padding(.top, 16)
         }
     }
 }

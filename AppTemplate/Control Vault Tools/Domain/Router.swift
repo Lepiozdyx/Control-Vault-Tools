@@ -49,6 +49,10 @@ class Router {
     
     open func presentSwiftUIView<V: View>(_ view: V) {
         let hosting = UIHostingController(rootView: NavigationView { view })
+        hosting.modalPresentationStyle = .pageSheet
+        if let sheet = hosting.sheetPresentationController {
+            sheet.prefersGrabberVisible = true
+        }
         guard let root = UIApplication.shared.connectedScenes
             .compactMap({ $0 as? UIWindowScene })
             .flatMap({ $0.windows })

@@ -108,7 +108,7 @@ struct StatScreen: View {
                     Spacer(minLength: 150)
                 }
                 .padding(.horizontal, 20)
-                .padding(.top, 60)
+                .padding(.top, 16)
             }
         }
         .task {
@@ -119,7 +119,7 @@ struct StatScreen: View {
     private var header: some View {
         VStack(alignment: .leading, spacing: 6) {
             Text("Statistics")
-                .font(.system(size: 34, weight: .semibold))
+                .font(.system(size: 34, weight: .regular, design: .monospaced))
                 .foregroundColor(.white)
             Text("Analysis of tool usage and work efficiency")
                 .foregroundColor(.gray)

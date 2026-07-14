@@ -15,7 +15,7 @@ struct ProjectsScreen: View {
                 HStack {
                     VStack(alignment: .leading) {
                         Text("Projects")
-                            .font(.system(size: 26.fitH, weight: .medium))
+                            .font(.system(size: 34, weight: .regular, design: .monospaced))
                             .foregroundColor(.white)
                         Text("Total: \(projects.count) projects")
                             .font(.system(size: 16.fitH, weight: .medium))
@@ -50,7 +50,7 @@ struct ProjectsScreen: View {
                 Spacer()
             }
             .padding(.horizontal, 16.fitW)
-            .padding(.top, 60.fitH)
+            .padding(.top, 16)
         }
     }
 }
@@ -80,10 +80,6 @@ struct ProjectRowView: View {
                 }
                 Spacer()
                 projStatus
-                    .resizable()
-                    .scaledToFit()
-                    .frame(height: 28.fitH)
-                Image(.pen)
                     .resizable()
                     .scaledToFit()
                     .frame(height: 28.fitH)

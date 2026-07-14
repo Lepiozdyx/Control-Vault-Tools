@@ -32,5 +32,6 @@ struct StyledTextField: View {
         }
         .cornerRadius(cornerRadius)
         .frame(height: 40.fitH)
+        .keyboardDismissToolbar()
     }
 }

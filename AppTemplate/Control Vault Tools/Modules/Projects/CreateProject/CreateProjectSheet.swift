@@ -85,6 +85,7 @@ struct CreateProjectSheet: View {
                     content
                     footer
                 }
+                .scrollIndicators(.hidden)
             }
             .padding(.horizontal, 20.fitW)
         }
@@ -109,6 +110,7 @@ struct CreateProjectSheet: View {
                     showingToolPicker = false
                 }
             ))
+            .presentationDragIndicator(.visible)
         }
     }
 
@@ -361,6 +363,7 @@ struct ToolPickerViewModelSheet: View {
                         }
                     }
                 }
+                .scrollIndicators(.hidden)
             }
             .frame(maxWidth: .infinity)
             .padding()

@@ -34,10 +34,6 @@ struct ToolRowView: View {
                     .resizable()
                     .scaledToFit()
                     .frame(height: 28.fitH)
-                Image(.pen)
-                    .resizable()
-                    .scaledToFit()
-                    .frame(height: 28.fitH)
             }
             
             Text(tool.name)

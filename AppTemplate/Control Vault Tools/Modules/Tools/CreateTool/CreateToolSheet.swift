@@ -34,6 +34,7 @@ struct CreateToolSheet: View {
                     Spacer()
                     actions
                 }
+                .scrollIndicators(.hidden)
             }
             .padding(.horizontal, 20.fitW)
             .onAppear {
@@ -107,6 +108,7 @@ struct CreateToolSheet: View {
                                     .padding()
                             }
                             .presentationDetents([.medium, .large])
+                            .presentationDragIndicator(.visible)
                         }
                     }
                     .padding(.top)

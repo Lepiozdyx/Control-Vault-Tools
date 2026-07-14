@@ -178,7 +178,7 @@ struct ProfileScreen: View {
             VStack(alignment: .leading, spacing: 22.fitH) {
 
                 Text("Profile")
-                    .font(.system(size: 38.fitW, weight: .regular))
+                    .font(.system(size: 34, weight: .regular, design: .monospaced))
                     .foregroundStyle(.white)
 
                 Text("Your workshop identity and personal info")
@@ -197,7 +197,7 @@ struct ProfileScreen: View {
                 }
             }
             .padding(.horizontal, 22.fitW)
-            .padding(.top, 44.fitH)
+            .padding(.top, 16)
 
             Spacer(minLength: 130.fitH)
         }
@@ -211,6 +211,7 @@ struct ProfileScreen: View {
                 EditProfileScreen(profile: profile) {
                     self.profile = profile
                 }
+                .presentationDragIndicator(.visible)
             }
         }
     }
@@ -529,6 +530,7 @@ struct ProfileTextField: View {
                     RoundedRectangle(cornerRadius: 16.fitW)
                         .stroke(Color.white.opacity(0.08), lineWidth: 1)
                 }
+                .keyboardDismissToolbar()
         }
     }
 }
@@ -568,6 +570,7 @@ struct ProfileTextEditor: View {
                 RoundedRectangle(cornerRadius: 16.fitW)
                     .stroke(Color.white.opacity(0.08), lineWidth: 1)
             }
+            .keyboardDismissToolbar()
         }
     }
 }

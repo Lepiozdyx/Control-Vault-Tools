@@ -119,7 +119,7 @@ struct MainScreen: View {
                     Spacer(minLength: 150)
                 }
                 .padding(.horizontal, 18)
-                .padding(.top, 56)
+                .padding(.top, 16)
             }
         }
         .task {
